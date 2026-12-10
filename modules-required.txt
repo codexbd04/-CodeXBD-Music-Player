@@ -1,1 +1,11 @@
 
+# Termux System Packages (pkg install)
+python
+mpv
+ffmpeg
+python-numpy
+git
+curl
+
+# Python Modules (pip install - optional if using python-numpy via pkg)
+numpy
